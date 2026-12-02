@@ -16,7 +16,7 @@
   <sup>1</sup> NVIDIA &nbsp; <sup>2</sup> Nanyang Technological University &nbsp; <sup>3</sup> A*STAR
 </p>
 
-https://github.com/user-attachments/assets/b1116aa1-7017-4b8f-98cd-0897be9eb74e
+https://github.com/user-attachments/assets/e2b4f14e-a9db-4af8-8999-ba3900aad3dc
 
 <p align="center">
   <a href="https://research.nvidia.com/labs/sil/projects/rover">Project</a> |
