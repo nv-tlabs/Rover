@@ -29,8 +29,7 @@ https://github.com/user-attachments/assets/e2b4f14e-a9db-4af8-8999-ba3900aad3dc
 
 ## News
 
-- **December 2026** — The [Rover paper](https://arxiv.org/abs/2612.04354) is now on arXiv.
-  Try the [Camera UI](#camera-ui) with our [evaluation examples](https://huggingface.co/datasets/chaoyue7/Rover-Eval-data) to design a target camera trajectory.
+- **2026.12:** We’ve released the paper, inference code, and model weights for Rover.
 
 ## Installation
 
