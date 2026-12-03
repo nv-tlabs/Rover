@@ -27,6 +27,11 @@ https://github.com/user-attachments/assets/e2b4f14e-a9db-4af8-8999-ba3900aad3dc
 
 **Given a source video and a target camera trajectory, Rover synthesizes new views while preserving contact, motion, and object state.**
 
+## News
+
+- **December 2026** — The [Rover paper](https://arxiv.org/abs/2612.04354) is now on arXiv.
+  Try the [Camera UI](#camera-ui) with our [evaluation examples](https://huggingface.co/datasets/chaoyue7/Rover-Eval-data) to design a target camera trajectory.
+
 ## Installation
 
 We tested Rover on Linux with **Python 3.10.19**, **PyTorch 2.10.0 (CUDA 12.8)**,
@@ -201,11 +206,11 @@ sharing their code and research:
 ## Citation
 
 ```bibtex
-@misc{rover2026,
+@article{song2026rover,
   title = {Rover: Interaction-Preserving Video Reshooting},
   author = {Chaoyue Song and Tianshi Cao and Kangxue Yin and Shengyu Huang and Tianchang Shen and Zan Gojcic and Fayao Liu and Guosheng Lin and Jiawei Ren},
-  year = {2026},
-  note = {Research software}
+  journal = {arXiv preprint arXiv:2612.04354},
+  year = {2026}
 }
 ```
 
