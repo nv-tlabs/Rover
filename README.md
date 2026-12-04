@@ -22,6 +22,7 @@ https://github.com/user-attachments/assets/e5a5dfd3-b926-4a67-b643-0746fbae8114
   <a href="https://research.nvidia.com/labs/sil/projects/rover">Project</a> |
   <a href="https://research.nvidia.com/labs/sil/projects/rover/assets/paper/Rover.pdf">Paper</a> |
   <a href="https://huggingface.co/chaoyue7/Rover">Weights</a> |
+  <a href="https://www.youtube.com/watch?v=HMLkXdjBGiQ">Video</a> |
   <a href="https://huggingface.co/datasets/chaoyue7/Rover-Eval-data">Eval Data</a>
 </p>
 
